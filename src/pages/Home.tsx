@@ -108,7 +108,7 @@ export default function Home() {
               <img
                 className="w-full h-full object-cover transition-all duration-1000 object-top hover:scale-110"
                 alt="Chisom - Frontend Developer"
-                      src="/public/Chisom.png"
+                      src="/Chisom.png"
                 
               />
               <div className="absolute bottom-10 left-10 right-10 p-6 bg-background/80 backdrop-blur-md rounded-3xl border border-outline-variant/30 hidden lg:block">
@@ -144,7 +144,7 @@ export default function Home() {
                     <img
                       className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                       alt="Chisom - Frontend Developer"
-                      src="/public/Chisom.png"
+                      src="/Chisom.png"
                     />
                   </div>
                   
