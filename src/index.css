@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #006a61;
+  --color-primary-dim: #005d55;
+  --color-on-primary: #dcfff8;
+  --color-primary-container: #89f5e7;
+  --color-on-primary-container: #005c54;
+  --color-primary-fixed: #89f5e7;
+  --color-primary-fixed-dim: #7ae7d8;
+  --color-on-primary-fixed: #004841;
+  --color-on-primary-fixed-variant: #00675e;
+  
+  --color-surface: #f7f9fb;
+  --color-on-surface: #2a3439;
+  --color-surface-variant: #d9e4ea;
+  --color-on-surface-variant: #566166;
+  
+  --color-background: #f7f9fb;
+  --color-on-background: #2a3439;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f4f7;
+  --color-surface-container: #e8eff3;
+  --color-surface-container-high: #e1e9ee;
+  --color-surface-container-highest: #d9e4ea;
+  
+  --color-outline: #717c82;
+  --color-outline-variant: #a9b4b9;
+
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-label: "IBM Plex Sans", sans-serif;
+}
+
+@layer base {
+  .dark {
+    --color-primary: #89f5e7;
+    --color-primary-dim: #7ae7d8;
+    --color-on-primary: #003732;
+    --color-primary-container: #005049;
+    --color-on-primary-container: #89f5e7;
+    
+    --color-surface: #0e1415;
+    --color-on-surface: #dee3e5;
+    --color-surface-variant: #3f484a;
+    --color-on-surface-variant: #bfc8ca;
+    
+    --color-background: #0e1415;
+    --color-on-background: #dee3e5;
+    
+    --color-surface-container-lowest: #090f10;
+    --color-surface-container-low: #161c1d;
+    --color-surface-container: #1a2021;
+    --color-surface-container-high: #252b2c;
+    --color-surface-container-highest: #2f3637;
+    
+    --color-outline: #899294;
+    --color-outline-variant: #3f484a;
+  }
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6, .font-headline {
+  font-family: var(--font-headline);
+}
