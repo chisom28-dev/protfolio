@@ -145,6 +145,7 @@ export default function Home() {
                       className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                       alt="Chisom - Frontend Developer"
                       src="/Chisom.png"
+                      loading="lazy"
                     />
                   </div>
                   
